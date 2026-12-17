@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Held-out workday evaluation (Mean $\pm$ SD across seeded test days; $n=26, k=6, p=1500$).}
+\label{tab:main_results}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Method & AWT (s) $\downarrow$ & ASWT ($\text{s}^2$) $\downarrow$ & $P_{95}$ Wait (s) $\downarrow$ & AJT (s) $\downarrow$ & Skips & Multi-Car \\
+\midrule
+Random & $159.12 \pm 12.24$ & $171044 \pm 41467$ & $711.1 \pm 120.5$ & $213.1 \pm 12.4$ & 44.2 & 0 \\
+Nearest Car & $66.08 \pm 5.06$ & $12756 \pm 2727$ & $222.2 \pm 35.1$ & $127.6 \pm 4.9$ & 92.5 & 0 \\
+Observable ETD & $\mathbf{52.45 \pm 2.17}$ & $\mathbf{6595 \pm 662}$ & $167.1 \pm 10.1$ & $\mathbf{110.8 \pm 2.1}$ & 77.3 & 0 \\
+Nikovski-Brand DP & $60.37 \pm 2.27$ & $9264 \pm 1785$ & $166.9 \pm 5.4$ & $115.9 \pm 2.3$ & 52.0 & 0 \\
+Wan et al. (2024) & $57.56 \pm 2.23$ & $9418 \pm 1490$ & $167.2 \pm 5.3$ & $119.1 \pm 2.7$ & 302.3 & 8356 \\
+DeepSets D3QN (Ours) & $58.25 \pm 2.08$ & $9026 \pm 1691$ & $\mathbf{164.4 \pm 2.9}$ & $120.1 \pm 1.9$ & 322.9 & 8202 \\
+\bottomrule
+\end{tabular}}
+\end{table}
